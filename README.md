@@ -3,7 +3,7 @@
 Website for Khalsa Travel Dhakar, a taxi and car hire business in Dhakar, Miani Malahan, Gurdaspur district, Punjab.
 Plain HTML, CSS and JavaScript in English and Punjabi. There is no build step.
 
-## Before going live
+## Phone number and hours
 
 The phone number in `config.js` is used for both calls and WhatsApp. The opening hours come from the Google Maps listing (December 2026).
 If WhatsApp moves to another number, fill in `whatsapp`. If the phone number changes, also change
@@ -26,4 +26,5 @@ python3 -m http.server 8000
 
 Then open http://localhost:8000. To publish on Vercel, import this repository with the framework preset "Other" and leave the build command empty.
 
-Once the site has its web address, change `og:image` in `index.html` to the full URL (for example `https://your-domain/assets/share.png`) so WhatsApp and Facebook show the picture when the link is shared.
+The site is live at https://travel-website-dhakar.vercel.app/ and Vercel publishes every change to `main`. If the address changes, replace it in
+`index.html`, where it is used for the link preview picture and for search engines.

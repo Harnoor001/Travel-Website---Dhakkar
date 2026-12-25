@@ -10,7 +10,8 @@ en: {
   needTo: 'Please tell us where you are going.', needPast: 'That date has passed. Please choose another.', needPeople: 'Please enter 1 to 60 passengers.',
   kinds: { all: 'All', yatra: 'Gurdwaras and yatra', air: 'Airports', hills: 'Hills', city: 'Cities' },
   trips: { one: 'One way', ret: 'Return, same day', days: 'Several days', month: 'Monthly' },
-  hello: 'Sat Sri Akal ji, I need a car.', m: { trip: 'Trip', from: 'From', to: 'To', date: 'Date', time: 'Time', people: 'Passengers', name: 'Name', note: 'Note' }
+  cars: { any: 'Either', 5: '5 seater', 7: '7 seater' },
+  hello: 'Sat Sri Akal ji, I need a car.', m: { car: 'Car', trip: 'Trip', from: 'From', to: 'To', date: 'Date', time: 'Time', people: 'Passengers', name: 'Name', note: 'Note' }
 },
 pa: {
   title: 'Khalsa Travel Dhakar | ਟੈਕਸੀ ਅਤੇ ਕਾਰ, ਗੁਰਦਾਸਪੁਰ', other: 'English', route: 'ਰਸਤਾ ਵੇਖੋ', call: 'ਫ਼ੋਨ ਕਰੋ', sendWa: 'WhatsApp ’ਤੇ ਭੇਜੋ', sendIg: 'ਕਾਪੀ ਕਰੋ ਤੇ Instagram ਖੋਲ੍ਹੋ',
@@ -18,14 +19,19 @@ pa: {
   needTo: 'ਕਿਰਪਾ ਕਰਕੇ ਦੱਸੋ ਕਿੱਥੇ ਜਾਣਾ ਹੈ।', needPast: 'ਇਹ ਤਾਰੀਖ਼ ਲੰਘ ਚੁੱਕੀ ਹੈ। ਕੋਈ ਹੋਰ ਚੁਣੋ।', needPeople: 'ਸਵਾਰੀਆਂ 1 ਤੋਂ 60 ਤੱਕ ਲਿਖੋ।',
   kinds: { all: 'ਸਾਰੇ', yatra: 'ਗੁਰਦੁਆਰੇ ਤੇ ਯਾਤਰਾ', air: 'ਹਵਾਈ ਅੱਡੇ', hills: 'ਪਹਾੜ', city: 'ਸ਼ਹਿਰ' },
   trips: { one: 'ਇੱਕ ਪਾਸਾ', ret: 'ਆਉਣਾ-ਜਾਣਾ, ਉਸੇ ਦਿਨ', days: 'ਕਈ ਦਿਨ', month: 'ਮਹੀਨੇਵਾਰ' },
-  hello: 'ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ, ਮੈਨੂੰ ਕਾਰ ਚਾਹੀਦੀ ਹੈ।', m: { trip: 'ਸਫ਼ਰ', from: 'ਕਿੱਥੋਂ', to: 'ਕਿੱਥੇ', date: 'ਤਾਰੀਖ਼', time: 'ਸਮਾਂ', people: 'ਸਵਾਰੀਆਂ', name: 'ਨਾਮ', note: 'ਨੋਟ' },
-  skip: 'ਸਿੱਧਾ ਸਮੱਗਰੀ ’ਤੇ ਜਾਓ', navPlaces: 'ਥਾਵਾਂ', navBook: 'ਕਾਰ ਬੁੱਕ ਕਰੋ', navFind: 'ਸਾਡਾ ਪਤਾ',
+  cars: { any: 'ਕੋਈ ਵੀ', 5: '5 ਸੀਟਰ', 7: '7 ਸੀਟਰ' },
+  hello: 'ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ, ਮੈਨੂੰ ਕਾਰ ਚਾਹੀਦੀ ਹੈ।', m: { car: 'ਕਾਰ', trip: 'ਸਫ਼ਰ', from: 'ਕਿੱਥੋਂ', to: 'ਕਿੱਥੇ', date: 'ਤਾਰੀਖ਼', time: 'ਸਮਾਂ', people: 'ਸਵਾਰੀਆਂ', name: 'ਨਾਮ', note: 'ਨੋਟ' },
+  skip: 'ਸਿੱਧਾ ਸਮੱਗਰੀ ’ਤੇ ਜਾਓ', navCars: 'ਕਾਰਾਂ', navPlaces: 'ਥਾਵਾਂ', navBook: 'ਕਾਰ ਬੁੱਕ ਕਰੋ', navFind: 'ਸਾਡਾ ਪਤਾ',
   h1: 'ਗੁਰਦਾਸਪੁਰ ਦੇ ਪਿੰਡ Dhakar ਤੋਂ ਟੈਕਸੀ ਅਤੇ ਕਾਰ',
-  lead: 'ਅੰਮ੍ਰਿਤਸਰ, ਹਵਾਈ ਅੱਡੇ, ਵਿਆਹ ਜਾਂ ਪਹਾੜਾਂ ਨੂੰ ਜਾਣਾ ਹੈ? ਦੱਸੋ ਕਿੱਥੇ ਤੇ ਕਦੋਂ, ਅਸੀਂ ਕਾਰ ਅਤੇ ਕਿਰਾਇਆ ਦੱਸ ਦੇਵਾਂਗੇ।',
-  ask: 'ਕਾਰ ਮੰਗਵਾਓ', insta: 'Instagram ’ਤੇ ਸੁਨੇਹਾ ਭੇਜੋ',
+  lead: 'ਅੰਮ੍ਰਿਤਸਰ, ਹਵਾਈ ਅੱਡੇ, ਵਿਆਹ ਅਤੇ ਪਹਾੜਾਂ ਲਈ 5 ਸੀਟਰ ਤੇ 7 ਸੀਟਰ ਕਾਰਾਂ। ਬੁਕਿੰਗ ਲਈ ਫ਼ੋਨ ਕਰੋ, ਜਾਂ WhatsApp ’ਤੇ ਸਫ਼ਰ ਦੀ ਜਾਣਕਾਰੀ ਭੇਜੋ।',
+  carsH: 'ਦੋ ਤਰ੍ਹਾਂ ਦੀਆਂ ਕਾਰਾਂ', five: '5 ਸੀਟਰ', seven: '7 ਸੀਟਰ', car: 'ਕਾਰ',
+  fiveP: 'ਡਰਾਈਵਰ ਤੋਂ ਇਲਾਵਾ 4 ਸਵਾਰੀਆਂ ਤੱਕ। ਹਵਾਈ ਅੱਡੇ, ਹਸਪਤਾਲ ਜਾਂ ਛੋਟੇ ਪਰਿਵਾਰ ਲਈ ਵਧੀਆ।',
+  sevenP: 'ਡਰਾਈਵਰ ਤੋਂ ਇਲਾਵਾ 6 ਸਵਾਰੀਆਂ ਤੱਕ। ਵਿਆਹ, ਯਾਤਰਾ ਅਤੇ ਪਰਿਵਾਰ ਨਾਲ ਲੰਮੇ ਸਫ਼ਰ ਲਈ ਵਧੀਆ।',
+  askFive: '5 ਸੀਟਰ ਚੁਣੋ', askSeven: '7 ਸੀਟਰ ਚੁਣੋ',
+  ask: 'ਸਫ਼ਰ ਦੀ ਜਾਣਕਾਰੀ ਭੇਜੋ', insta: 'Instagram ’ਤੇ ਸੁਨੇਹਾ ਭੇਜੋ',
   placesH: 'ਕਿੱਥੇ ਜਾਣਾ ਹੈ?', placesP: 'ਬੁਕਿੰਗ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਥਾਂ ਚੁਣੋ, ਜਾਂ ਪਹਿਲਾਂ Dhakar ਤੋਂ ਰਸਤਾ ਵੇਖੋ। ਜੇ ਥਾਂ ਸੂਚੀ ਵਿੱਚ ਨਹੀਂ, ਤਾਂ ਫਾਰਮ ਵਿੱਚ ਲਿਖ ਦਿਓ।',
   mapNote: 'ਥਾਵਾਂ ਆਪਣੀ ਅਸਲ ਸਥਿਤੀ ’ਤੇ ਹਨ। ਲਕੀਰਾਂ ਦਿਸ਼ਾ ਦੱਸਦੀਆਂ ਹਨ, ਸੜਕਾਂ ਨਹੀਂ।',
-  bookH: 'ਕਾਰ ਮੰਗਵਾਓ', trip: 'ਸਫ਼ਰ', from: 'ਕਿੱਥੋਂ ਲੈਣਾ ਹੈ', to: 'ਕਿੱਥੇ ਜਾਣਾ ਹੈ', date: 'ਤਾਰੀਖ਼', time: 'ਚੱਲਣ ਦਾ ਸਮਾਂ', people: 'ਸਵਾਰੀਆਂ', name: 'ਤੁਹਾਡਾ ਨਾਮ',
+  bookH: 'ਸਫ਼ਰ ਦੀ ਜਾਣਕਾਰੀ ਭੇਜੋ', trip: 'ਸਫ਼ਰ', from: 'ਕਿੱਥੋਂ ਲੈਣਾ ਹੈ', to: 'ਕਿੱਥੇ ਜਾਣਾ ਹੈ', date: 'ਤਾਰੀਖ਼', time: 'ਚੱਲਣ ਦਾ ਸਮਾਂ', people: 'ਸਵਾਰੀਆਂ', name: 'ਤੁਹਾਡਾ ਨਾਮ',
   note: 'ਹੋਰ ਕੁਝ? (ਸਾਮਾਨ, ਰਾਹ ਵਿੱਚ ਰੁਕਣਾ, ਬਜ਼ੁਰਗ)', msgH: 'ਤੁਹਾਡਾ ਸੁਨੇਹਾ', copy: 'ਸੁਨੇਹਾ ਕਾਪੀ ਕਰੋ',
   noPay: 'ਇਹ ਸਿਰਫ਼ ਪੁੱਛਗਿੱਛ ਹੈ। ਕਾਰ ਤੇ ਕਿਰਾਇਆ ਤੈਅ ਹੋਣ ਤੱਕ ਕੁਝ ਵੀ ਬੁੱਕ ਨਹੀਂ ਹੁੰਦਾ ਅਤੇ ਕੋਈ ਪੈਸਾ ਨਹੀਂ ਲੱਗਦਾ।',
   findH: 'ਸਾਡਾ ਪਤਾ', dir: 'ਰਸਤਾ ਪਤਾ ਕਰੋ', gm: 'ਫੋਟੋਆਂ, ਰਿਵਿਊ ਅਤੇ ਲੋਕੇਸ਼ਨ', jd: 'Khalsa Travels Dhakkar ਦੇ ਨਾਂ ਹੇਠ', foot: 'Dhakar, ਜ਼ਿਲ੍ਹਾ ਗੁਰਦਾਸਪੁਰ, ਪੰਜਾਬ'
@@ -50,7 +56,7 @@ const PLACES = [
 
 const english = {};
 all('[data-t]').forEach(e => english[e.dataset.t] = e.textContent);
-let lang = 'en', kind = 'all', trip = 'one', picked = null;
+let lang = 'en', kind = 'all', trip = 'one', car = 'any', picked = null;
 try { if (localStorage.lang === 'pa') lang = 'pa'; } catch {}
 const T = () => TEXT[lang];
 
@@ -60,6 +66,8 @@ href('[data-jd]', B.justdial);
 href('[data-place]', B.mapsPlace);
 href('[data-dir]', `https://www.google.com/maps/dir/?api=1&destination=${B.lat},${B.lng}`);
 if (B.phone) all('[data-call]').forEach(a => { a.href = `tel:+${B.phone}`; a.hidden = false; });
+
+if (wa) { all('[data-wa]').forEach(a => a.hidden = false); all('[data-spare]').forEach(a => a.hidden = true); }
 
 const showPhone = p => /^91\d{10}$/.test(p) ? `+91 ${p.slice(2, 7)} ${p.slice(7)}` : `+${p}`;
 const pad = n => String(n).padStart(2, '0');
@@ -89,7 +97,7 @@ function drawMap() {
 function message() {
   const v = id => $(id).value.trim(), m = T().m, d = v('date');
   const date = d && new Date(d + 'T12:00').toLocaleDateString(lang === 'pa' ? 'pa-IN' : 'en-IN', { weekday: 'short', day: 'numeric', month: 'long', year: 'numeric' });
-  const rows = [[m.trip, T().trips[trip]], [m.from, v('from')], [m.to, v('to')], [m.date, date], [m.time, v('time')], [m.people, v('people')], [m.name, v('name')], [m.note, v('note')]];
+  const rows = [[m.trip, T().trips[trip]], [m.car, car !== 'any' && T().cars[car]], [m.from, v('from')], [m.to, v('to')], [m.date, date], [m.time, v('time')], [m.people, v('people')], [m.name, v('name')], [m.note, v('note')]];
   return T().hello + '\n' + rows.filter(r => r[1]).map(r => r.join(': ')).join('\n');
 }
 const preview = () => $('bubble').textContent = message();
@@ -101,9 +109,12 @@ function render() {
   $('lang').textContent = T().other; $('lang').lang = lang === 'en' ? 'pa' : 'en';
   $('send').textContent = wa ? T().sendWa : T().sendIg;
   if (B.phone) all('[data-call]').forEach(a => a.textContent = a.dataset.call ? T().call : `${T().call} ${showPhone(B.phone)}`);
+  href('[data-wa]', `https://wa.me/${wa}?text=${encodeURIComponent(T().hello)}`);
   const hours = lang === 'pa' && B.hoursPunjabi || B.hours;
   $('hours').textContent = hours; $('hours').hidden = !hours;
-  $('trips').innerHTML = Object.entries(T().trips).map(([k, v]) => `<label><input type="radio" name="trip" value="${k}" ${k === trip ? 'checked' : ''}>${v}</label>`).join('');
+  const radios = (name, opts, on) => Object.entries(opts).map(([k, v]) => `<label><input type="radio" name="${name}" value="${k}" ${k === on ? 'checked' : ''}>${v}</label>`).join('');
+  $('trips').innerHTML = radios('trip', T().trips, trip);
+  $('carPick').innerHTML = radios('car', T().cars, car);
   $('err').textContent = $('status').textContent = '';
   drawList(); drawMap(); preview();
 }
@@ -138,11 +149,13 @@ $('list').onclick = e => { const b = e.target.closest('button'); if (b) pick(+b.
 $('map').onclick = e => { const g = e.target.closest('g'); if (g) pick(+g.dataset.i); };
 $('form').oninput = e => {
   if (e.target.name === 'trip') trip = e.target.value;
+  if (e.target.name === 'car') car = e.target.value;
   if (e.target.id === 'to') { const i = PLACES.findIndex(p => p[lang] === e.target.value); picked = i < 0 ? null : i; drawList(); drawMap(); }
   $('status').textContent = '';
   preview();
 };
 $('form').onsubmit = e => { e.preventDefault(); $('send').click(); };
+all('[data-car]').forEach(a => a.onclick = () => { car = a.dataset.car; document.querySelector(`[name=car][value="${car}"]`).checked = true; preview(); });
 $('copy').onclick = () => { if (valid()) copy(); };
 $('send').onclick = () => {
   if (!valid()) return;

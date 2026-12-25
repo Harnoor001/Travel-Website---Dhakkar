@@ -26,6 +26,7 @@ nav a{text-decoration:none;font-weight:500;padding:10px 0}nav a:hover{text-decor
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:8px 22px;border:2px solid var(--ink);border-radius:8px;background:#fff;color:var(--ink);font-size:18px;font-weight:600;line-height:1.2;text-decoration:none;cursor:pointer}
 .btn:hover{background:var(--ink);color:#fff}
 .btn.main{background:var(--red);border-color:var(--red);color:#fff}.btn.main:hover{background:#a42412;border-color:#a42412}
+.btn.wa{background:#25d366;border-color:#25d366}.btn.wa:hover{background:#1da851;border-color:#1da851;color:var(--ink)}
 .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
 
 .hero{background:linear-gradient(#bfe0ec,#e6f2f1 70%);position:relative;height:min(860px,calc(100svh - 60px));min-height:660px;overflow:hidden}
@@ -40,6 +41,12 @@ nav a{text-decoration:none;font-weight:500;padding:10px 0}nav a:hover{text-decor
 @keyframes roll{from{transform:rotate(-1790deg)}}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
+.cars{background:var(--ink);color:#fff}
+.cars .two{margin-top:30px}
+.cars svg{display:block;width:100%;max-width:480px}
+.cars h3{font-size:34px;line-height:1.2;margin:16px 0 4px}
+.cars .btn{border-color:#fff}.cars .btn.main{border-color:var(--red)}
+.cars .btn:not(.main):hover{background:var(--yellow);border-color:var(--yellow);color:var(--ink)}
 .places{background:var(--white)}
 .places p{margin-top:12px}
 .kinds,.seg{display:flex;flex-wrap:wrap;gap:8px}

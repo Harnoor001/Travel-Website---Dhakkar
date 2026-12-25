@@ -4,12 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Khalsa Travel Dhakar | Taxi and car hire, Gurdaspur, Punjab</title>
-<meta name="description" content="Taxi and car hire from Dhakar, Miani Malahan, Gurdaspur district, Punjab 143517. Ask for a car to Amritsar, the airport, gurdwaras, the hills or anywhere else.">
+<meta name="description" content="5 seater and 7 seater cars for hire from Dhakar, Miani Malahan, Gurdaspur district, Punjab 143517. Call +91 94179 78047 to book a car to Amritsar, the airport, gurdwaras or the hills.">
 <meta name="theme-color" content="#f4bd16">
+<link rel="canonical" href="https://travel-website-dhakar.vercel.app/">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://travel-website-dhakar.vercel.app/">
 <meta property="og:title" content="Khalsa Travel Dhakar">
-<meta property="og:description" content="Taxi and car hire from Dhakar, Gurdaspur district, Punjab.">
-<meta property="og:image" content="assets/share.png">
+<meta property="og:description" content="5 seater and 7 seater cars from Dhakar, Gurdaspur. Call +91 94179 78047 to book.">
+<meta property="og:image" content="https://travel-website-dhakar.vercel.app/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,7 +21,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Paaji+2:wght@600;700&family=Mukta+Mahee:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="styles.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"TaxiService","name":"Khalsa Travel Dhakar","alternateName":"Khalsa Travels Dhakkar",
+{"@context":"https://schema.org","@type":"TaxiService","name":"Khalsa Travel Dhakar","alternateName":"Khalsa Travels Dhakkar","url":"https://travel-website-dhakar.vercel.app/",
 "provider":{"@type":"LocalBusiness","name":"Khalsa Travel Dhakar","telephone":"+919417978047","openingHours":"Mo-Su 00:00-23:59",
 "address":{"@type":"PostalAddress","streetAddress":"Dhakar, Miani Malahan","addressRegion":"Punjab","postalCode":"143517","addressCountry":"IN"},
 "geo":{"@type":"GeoCoordinates","latitude":31.8230966,"longitude":75.5174079},
@@ -30,6 +34,7 @@
 <header>
   <a class="brand" href="#top"><img src="assets/favicon.svg" alt="" width="34" height="34"><span>Khalsa Travel Dhakar</span></a>
   <nav aria-label="Main">
+    <a href="#cars" data-t="navCars">Cars</a>
     <a href="#places" data-t="navPlaces">Places</a>
     <a href="#book" data-t="navBook">Book a car</a>
     <a href="#find" data-t="navFind">Find us</a>
@@ -41,11 +46,12 @@
 <section class="hero" id="top">
   <div class="say">
     <h1 data-t="h1">Taxi and car hire from Dhakar, Gurdaspur</h1>
-    <p data-t="lead">Going to Amritsar, the airport, a wedding or the hills? Tell us where and when, and we’ll reply with a car and a price.</p>
+    <p data-t="lead">5 seater and 7 seater cars for Amritsar, the airport, weddings and the hills. Call us to book, or send your trip on WhatsApp.</p>
     <div class="acts">
-      <a class="btn main" href="#book" data-t="ask">Ask for a car</a>
-      <a class="btn" data-call hidden></a>
-      <a class="btn" data-insta target="_blank" rel="noopener" data-t="insta">Message on Instagram</a>
+      <a class="btn main" data-call hidden></a>
+      <a class="btn wa" data-wa target="_blank" rel="noopener" hidden>WhatsApp</a>
+      <a class="btn" href="#book" data-t="ask">Send trip details</a>
+      <a class="btn" data-insta data-spare target="_blank" rel="noopener" data-t="insta">Message on Instagram</a>
     </div>
   </div>
   <svg class="scene" viewBox="0 0 1600 640" preserveAspectRatio="xMidYMax slice" role="img" aria-labelledby="sceneT">
@@ -81,7 +87,7 @@
     <!-- milestone -->
     <g transform="translate(520 438)"><path d="M0 96V32a36 36 0 0 1 72 0v64z" fill="#fff"/><path d="M0 38v-6a36 36 0 0 1 72 0v6z" fill="#f08a1c"/><path d="M58 96V6a36 36 0 0 1 14 26v64z" fill="#123c37" opacity=".14"/><text x="35" y="62" text-anchor="middle" font-size="17">Dhakar</text><text x="35" y="86" text-anchor="middle" font-size="20">0 km</text></g>
     <!-- car -->
-    <g class="car"><g transform="translate(660 398)">
+    <g class="car"><g transform="translate(660 398)"><g id="seven">
       <ellipse cx="258" cy="188" rx="268" ry="11" fill="#1d2728" opacity=".55"/>
       <path d="M96 6h176" stroke="#7b8a87" stroke-width="6" stroke-linecap="round"/>
       <path d="M8 132 12 92Q14 78 28 72L50 30Q58 12 82 12H268Q300 12 322 28L374 68 464 82Q498 88 502 112L506 136Q506 150 494 150H20Q8 148 8 132z" fill="url(#paint)"/>
@@ -95,8 +101,41 @@
       <path d="M12 88l18-8-2 30-18 2z" fill="#d8361f"/><path d="M478 128h26v10h-24z" fill="#f4bd16"/>
       <path d="M54 150a48 48 0 0 1 96 0zM364 150a48 48 0 0 1 96 0z" fill="#1c2524"/>
       <use href="#wheel" x="102" y="150"/><use href="#wheel" x="412" y="150"/>
-    </g></g>
+    </g></g></g>
   </svg>
+</section>
+
+<section class="cars" id="cars">
+  <div class="wrap">
+    <h2 data-t="carsH">Two sizes of car</h2>
+    <div class="two">
+      <article>
+        <svg viewBox="0 0 520 206" aria-hidden="true">
+          <ellipse cx="258" cy="190" rx="258" ry="11" fill="#0a2623"/>
+          <path d="M10 130 14 98Q18 84 40 81L92 74 140 36Q156 24 182 24H268Q292 24 312 38L360 74 460 88Q496 94 500 116L504 136Q504 150 492 150H20Q8 148 10 130z" fill="url(#paint)"/>
+          <path d="M10 128 503 124 504 136Q504 150 492 150H20Q8 148 10 130z" fill="#b9c6c2"/>
+          <path d="M112 74 150 44Q160 36 178 36H214V74zM224 36H264Q284 36 300 48L334 74H224z" fill="url(#glass)"/>
+          <path d="M172 36h18l-24 38h-20zM252 36h15l-24 38h-15z" fill="#fff" opacity=".22"/>
+          <path d="M219 36V146M344 76l8 68M112 78l-4 20" stroke="#a3b2ae" stroke-width="2.500" fill="none"/>
+          <path d="M184 92h22M314 92h22" stroke="#8b9a96" stroke-width="6" stroke-linecap="round"/>
+          <path d="M328 64h20q6 10-2 14h-14z" fill="#e3e9e6" stroke="#8b9a96" stroke-width="2"/>
+          <path d="M450 91q36 4 44 22l-34-4z" fill="#fff3b8" stroke="#a3b2ae" stroke-width="2"/>
+          <path d="M15 94l28-6-6 22-24 4z" fill="#d8361f"/><path d="M476 129h27v10h-25z" fill="#f4bd16"/>
+          <path d="M54 150a48 48 0 0 1 96 0zM364 150a48 48 0 0 1 96 0z" fill="#1c2524"/>
+          <use href="#wheel" x="102" y="150"/><use href="#wheel" x="412" y="150"/>
+        </svg>
+        <h3 data-t="five">5 seater</h3>
+        <p data-t="fiveP">Up to 4 passengers, plus the driver. Good for the airport, a hospital visit or a small family.</p>
+        <div class="acts"><a class="btn main" data-call hidden></a><a class="btn" href="#book" data-car="5" data-t="askFive">Choose 5 seater</a></div>
+      </article>
+      <article>
+        <svg viewBox="0 0 520 206" aria-hidden="true"><use href="#seven"/></svg>
+        <h3 data-t="seven">7 seater</h3>
+        <p data-t="sevenP">Up to 6 passengers, plus the driver. Good for weddings, yatra and longer trips with family.</p>
+        <div class="acts"><a class="btn main" data-call hidden></a><a class="btn" href="#book" data-car="7" data-t="askSeven">Choose 7 seater</a></div>
+      </article>
+    </div>
+  </div>
 </section>
 
 <section class="places" id="places">
@@ -117,8 +156,9 @@
 <section class="book" id="book">
   <div class="wrap two">
     <form id="form" novalidate>
-      <h2 data-t="bookH">Ask for a car</h2>
+      <h2 data-t="bookH">Send your trip details</h2>
       <fieldset><legend data-t="trip">Trip</legend><div class="seg" id="trips"></div></fieldset>
+      <fieldset><legend data-t="car">Car</legend><div class="seg" id="carPick"></div></fieldset>
       <div class="grid">
         <label><span data-t="from">Pick-up from</span><input id="from" value="Dhakar" autocomplete="off"></label>
         <label><span data-t="to">Going to</span><input id="to" list="towns" autocomplete="off" aria-describedby="err"><datalist id="towns"></datalist></label>
@@ -150,6 +190,7 @@
       <div class="acts">
         <a class="btn main" data-dir target="_blank" rel="noopener" data-t="dir">Get directions</a>
         <a class="btn" data-call hidden></a>
+        <a class="btn wa" data-wa target="_blank" rel="noopener" hidden>WhatsApp</a>
       </div>
     </div>
     <ul class="links">
@@ -161,7 +202,7 @@
 </section>
 </main>
 <footer><div class="wrap"><span>Khalsa Travel Dhakar</span><span data-t="foot">Dhakar, Gurdaspur district, Punjab</span></div></footer>
-<div class="dock"><a class="btn" data-call="short" hidden></a><a class="btn main" href="#book" data-t="ask">Ask for a car</a></div>
+<div class="dock"><a class="btn main" data-call="short" hidden></a><a class="btn wa" data-wa target="_blank" rel="noopener" hidden>WhatsApp</a></div>
 <script src="config.js"></script>
 <script src="app.js"></script>
 </body>
