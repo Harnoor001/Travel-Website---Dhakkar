@@ -71,6 +71,7 @@ figcaption,.small{font-size:15px;margin-top:10px}
 
 .book{background:var(--yellow)}
 fieldset{border:0;padding:0;margin:22px 0 18px}legend{padding:0;margin-bottom:6px;font-weight:500}
+#swap{min-height:44px;font-size:16px;background:none}#swap:hover{background:var(--ink)}
 .seg label{border-color:var(--ink)}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .grid label{display:flex;flex-direction:column;justify-content:flex-end;gap:4px;font-weight:500}.wide{grid-column:1/-1}
@@ -105,3 +106,4 @@ nav{display:none}
 body{padding-bottom:72px}
 }
 @media(max-width:480px){.brand{font-size:19px}.hero .btn{flex:1 1 100%}#map text{font-size:13px}#map .home{font-size:15px}}
+@media(max-width:360px){#map text{font-size:12px}}

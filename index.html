@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Khalsa Travel Dhakar | Taxi and car hire, Gurdaspur, Punjab</title>
-<meta name="description" content="5 seater and 7 seater cars for hire from Dhakar, Miani Malahan, Gurdaspur district, Punjab 143517. Call +91 94179 78047 to book a car to Amritsar, the airport, gurdwaras or the hills.">
+<meta name="description" content="5 seater and 7 seater cars for hire from Dhakar, Miani Malahan, Gurdaspur district, Punjab 143517. Call +91 94179 78047 to book a car to Delhi, Delhi airport, Amritsar, gurdwaras or the hills.">
 <meta name="theme-color" content="#f4bd16">
 <link rel="canonical" href="https://travel-website-dhakar.vercel.app/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://travel-website-dhakar.vercel.app/">
 <meta property="og:title" content="Khalsa Travel Dhakar">
-<meta property="og:description" content="5 seater and 7 seater cars from Dhakar, Gurdaspur. Call +91 94179 78047 to book.">
+<meta property="og:description" content="5 seater and 7 seater cars from Dhakar, Gurdaspur to Delhi, Amritsar and the hills. Call +91 94179 78047 to book.">
 <meta property="og:image" content="https://travel-website-dhakar.vercel.app/assets/share.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -46,7 +46,7 @@
 <section class="hero" id="top">
   <div class="say">
     <h1 data-t="h1">Taxi and car hire from Dhakar, Gurdaspur</h1>
-    <p data-t="lead">5 seater and 7 seater cars for Amritsar, the airport, weddings and the hills. Call us to book, or send your trip on WhatsApp.</p>
+    <p data-t="lead">5 seater and 7 seater cars for Delhi, Amritsar, airports, weddings and the hills. Call us to book, or send your trip on WhatsApp.</p>
     <div class="acts">
       <a class="btn main" data-call hidden></a>
       <a class="btn wa" data-wa target="_blank" rel="noopener" hidden>WhatsApp</a>
@@ -160,8 +160,9 @@
       <fieldset><legend data-t="trip">Trip</legend><div class="seg" id="trips"></div></fieldset>
       <fieldset><legend data-t="car">Car</legend><div class="seg" id="carPick"></div></fieldset>
       <div class="grid">
-        <label><span data-t="from">Pick-up from</span><input id="from" value="Dhakar" autocomplete="off"></label>
+        <label><span data-t="from">Pick-up from</span><input id="from" list="towns" value="Dhakar" autocomplete="off"></label>
         <label><span data-t="to">Going to</span><input id="to" list="towns" autocomplete="off" aria-describedby="err"><datalist id="towns"></datalist></label>
+        <button class="btn wide" id="swap" type="button" data-t="swap">Swap pick-up and destination</button>
         <label><span data-t="date">Date</span><input id="date" type="date"></label>
         <label><span data-t="time">Pick-up time</span><input id="time" type="time"></label>
         <label><span data-t="people">Passengers</span><input id="people" type="number" min="1" max="60" inputmode="numeric" value="4"></label>
