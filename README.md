@@ -5,8 +5,8 @@ Plain HTML, CSS and JavaScript in English and Punjabi. There is no build step.
 
 ## Before going live
 
-The phone number and hours in `config.js` come from the Google Maps listing (December 2026). Check that they are right and that the
-number is on WhatsApp. If WhatsApp is on another number, fill in `whatsapp` as well. If the phone number changes, also change
+The phone number in `config.js` is used for both calls and WhatsApp. The opening hours come from the Google Maps listing (December 2026).
+If WhatsApp moves to another number, fill in `whatsapp`. If the phone number changes, also change
 `telephone` near the top of `index.html`, which is what search engines read.
 
 ## Editing
