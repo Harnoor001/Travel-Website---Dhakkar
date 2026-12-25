@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Khalsa Travel Dhakar | Taxi and car hire, Gurdaspur, Punjab</title>
-<meta name="description" content="5 seater and 7 seater cars for hire from Dhakar, Miani Malahan, Gurdaspur district, Punjab 143517. Call +91 94179 78047 to book a car to Delhi, Delhi airport, Amritsar, gurdwaras or the hills.">
-<meta name="theme-color" content="#f4bd16">
+<title>Khalsa Travel Dhakar | Taxi and car hire in Punjab, Delhi and the hills</title>
+<meta name="description" content="Taxi and car hire with pick-up from any town, home, airport or station in Punjab and Delhi. 5 seater and 7 seater cars, 24 hours. Call +91 94179 78047.">
+<meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="https://travel-website-dhakar.vercel.app/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://travel-website-dhakar.vercel.app/">
 <meta property="og:title" content="Khalsa Travel Dhakar">
-<meta property="og:description" content="5 seater and 7 seater cars from Dhakar, Gurdaspur to Delhi, Amritsar and the hills. Call +91 94179 78047 to book.">
+<meta property="og:description" content="Pick-up from anywhere, drop anywhere. 5 seater and 7 seater cars across Punjab, Delhi and the hills. Call +91 94179 78047.">
 <meta property="og:image" content="https://travel-website-dhakar.vercel.app/assets/share.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -18,7 +18,7 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Paaji+2:wght@600;700&family=Mukta+Mahee:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta+Mahee:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="styles.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"TaxiService","name":"Khalsa Travel Dhakar","alternateName":"Khalsa Travels Dhakkar","url":"https://travel-website-dhakar.vercel.app/",
@@ -26,7 +26,7 @@
 "address":{"@type":"PostalAddress","streetAddress":"Dhakar, Miani Malahan","addressRegion":"Punjab","postalCode":"143517","addressCountry":"IN"},
 "geo":{"@type":"GeoCoordinates","latitude":31.8230966,"longitude":75.5174079},
 "sameAs":["https://www.instagram.com/khalsatraveldhakar/"]},
-"areaServed":"Gurdaspur district, Punjab"}
+"areaServed":["Punjab","Delhi","Chandigarh","Haryana","Himachal Pradesh"]}
 </script>
 </head>
 <body>
@@ -34,27 +34,41 @@
 <header>
   <a class="brand" href="#top"><img src="assets/favicon.svg" alt="" width="34" height="34"><span>Khalsa Travel Dhakar</span></a>
   <nav aria-label="Main">
+    <a href="#services" data-t="navServices">Services</a>
     <a href="#cars" data-t="navCars">Cars</a>
-    <a href="#places" data-t="navPlaces">Places</a>
-    <a href="#book" data-t="navBook">Book a car</a>
-    <a href="#find" data-t="navFind">Find us</a>
+    <a href="#routes" data-t="navPlaces">Routes</a>
+    <a href="#find" data-t="navFind">Contact</a>
   </nav>
   <button id="lang" type="button" lang="pa">ਪੰਜਾਬੀ</button>
+  <a class="btn main top" data-call hidden></a>
 </header>
 
 <main id="main">
 <section class="hero" id="top">
-  <div class="say">
-    <h1 data-t="h1">Taxi and car hire from Dhakar, Gurdaspur</h1>
-    <p data-t="lead">5 seater and 7 seater cars for Delhi, Amritsar, airports, weddings and the hills. Call us to book, or send your trip on WhatsApp.</p>
-    <div class="acts">
-      <a class="btn main" data-call hidden></a>
-      <a class="btn wa" data-wa target="_blank" rel="noopener" hidden>WhatsApp</a>
-      <a class="btn" href="#book" data-t="ask">Send trip details</a>
-      <a class="btn" data-insta data-spare target="_blank" rel="noopener" data-t="insta">Message on Instagram</a>
+  <div class="wrap lead">
+    <div class="say">
+      <h1 data-t="h1">Taxi and car hire across Punjab, Delhi and the hills</h1>
+      <p data-t="lead">We pick you up from your home, hotel, airport or station in any town, and drop you wherever you need to go. Open 24 hours.</p>
+      <div class="acts">
+        <a class="btn main" data-call hidden></a>
+        <a class="btn wa" data-wa target="_blank" rel="noopener" hidden>WhatsApp</a>
+        <a class="btn" data-insta data-spare target="_blank" rel="noopener" data-t="insta">Message on Instagram</a>
+      </div>
     </div>
+    <form class="quick" id="quick" novalidate>
+      <h2 data-t="quickH">Get a price for your trip</h2>
+      <label><span data-t="from">Pick-up from</span><input id="q-from" data-f="from" list="towns" autocomplete="off" data-p="anyPlace" placeholder="Any town, airport or address"></label>
+      <label><span data-t="to">Drop at</span><input id="q-to" data-f="to" list="towns" autocomplete="off" data-p="anyPlace" placeholder="Any town, airport or address"></label>
+      <div class="pair">
+        <label><span data-t="date">Date</span><input id="q-date" data-f="date" type="date"></label>
+        <label><span data-t="car">Car</span><select id="q-car"></select></label>
+      </div>
+      <p class="err" role="alert"></p>
+      <button class="btn main" type="submit" data-send></button>
+      <a class="more" href="#book" data-t="moreDetails">Add time, passengers or a return trip</a>
+    </form>
   </div>
-  <svg class="scene" viewBox="0 0 1600 640" preserveAspectRatio="xMidYMax slice" role="img" aria-labelledby="sceneT">
+  <svg class="scene" viewBox="0 0 1600 640" role="img" aria-labelledby="sceneT">
     <title id="sceneT">A white car on a village road through mustard fields, with snowy mountains behind</title>
     <defs>
       <linearGradient id="field" x2="0" y2="1"><stop stop-color="#f8d84e"/><stop offset="1" stop-color="#efb20f"/></linearGradient>
@@ -64,13 +78,13 @@
       <g id="tree"><path d="M-3 0h7l-1-70h-5z" fill="#6d5a43"/><path d="M0-250c26 52 34 118 24 176-4 24-44 24-49 0-10-58 0-124 25-176z" fill="#2f6b4a"/><path d="M0-250c26 52 34 118 24 176-3 14-16 20-27 18 14-58 15-128 3-194z" fill="#22523b"/></g>
       <g id="wheel"><circle r="40" fill="#1c2524"/><circle r="26" fill="#cfd8d5"/><circle r="26" fill="none" stroke="#8b9a96" stroke-width="3"/><g class="spin" stroke="#71817d" stroke-width="6" stroke-linecap="round"><path d="M0-21V21M-20-6.500 20 6.500M-12.300 17 12.300-17M-20 6.500 20-6.500M-12.300-17 12.300 17"/></g><circle r="6" fill="#4d5c58"/></g>
     </defs>
-    <!-- mountains -->
-    <path d="M0 330 120 236 200 270 330 150 420 214 520 128 640 226 740 160 860 96 960 176 1060 120 1170 206 1290 110 1390 190 1480 146 1600 220V430H0z" fill="#a9c9d6"/>
-    <g fill="#fff"><path d="M330 150 268 208 306 200 330 226 352 198 392 214 420 214z"/><path d="M520 128 446 192 490 186 516 222 548 186 586 200 604 196z"/><path d="M860 96 766 146 812 152 846 198 878 152 926 168 946 164z"/><path d="M1060 120 984 162 1030 162 1056 200 1084 162 1122 170z"/><path d="M1290 110 1210 174 1256 164 1284 210 1314 164 1356 176 1372 176z"/></g>
-    <path d="M0 372 160 318 340 350 560 296 780 346 1000 300 1220 344 1420 304 1600 340V470H0z" fill="#7fa9a4"/>
+    <!-- mountains: low on the left behind the text, higher on the right -->
+    <path d="M0 372 140 336 300 350 470 306 600 330 760 268 860 300 1000 226 1090 268 1230 186 1330 250 1420 208 1600 296V430H0z" fill="#a9c9d6"/>
+    <g fill="#fff"><path d="M1000 226 932 262 966 258 992 284 1018 256 1050 262 1077 262z"/><path d="M1230 186 1154 231 1194 226 1224 262 1256 224 1294 236 1308 236z"/><path d="M1420 208 1368 233 1398 231 1418 256 1442 230 1469 232z"/></g>
+    <path d="M0 384 160 352 340 370 560 336 780 362 1000 328 1220 356 1420 322 1600 348V470H0z" fill="#7fa9a4"/>
     <!-- far tree line and village -->
     <path d="M0 402q60-28 120-8 70-30 150-2 80-24 150 0 90-26 170 2 80-28 160-2 90-24 170 2 80-28 170 0 90-26 170 0 90-26 170 0 80-22 170 4v60H0z" fill="#3f7a58"/>
-    <g transform="translate(1290 330)">
+    <g transform="translate(236 366) scale(.6)">
       <path d="M-62 90V34H62V90z" fill="#fff"/><path d="M20 90V34H62V90z" fill="#dfe8e6"/>
       <path d="M-26 34C-34 8-14-2 0-22 14-2 34 8 26 34z" fill="#fff"/><path d="M0-22C14-2 34 8 26 34H8C18 12 10-4 0-22z" fill="#dfe8e6"/><path d="M0-22v-14" stroke="#e8a50c" stroke-width="4"/>
       <g fill="#fff"><path d="M-60 34c-4-14 4-18 10-28 6 10 14 14 10 28zM40 34c-4-14 4-18 10-28 6 10 14 14 10 28z"/></g>
@@ -79,15 +93,13 @@
     </g>
     <!-- mustard -->
     <path d="M0 418q400-22 800-4t800-6v170H0z" fill="url(#field)"/><path d="M0 418q400-22 800-4t800-6v170H0z" fill="url(#bloom)"/>
-    <g><use href="#tree" x="70" y="520"/><use href="#tree" transform="translate(250 512) scale(.86)"/><use href="#tree" transform="translate(410 506) scale(.74)"/><use href="#tree" transform="translate(1130 506) scale(.74)"/><use href="#tree" transform="translate(1440 514) scale(.9)"/><use href="#tree" x="1550" y="524"/></g>
+    <g><use href="#tree" transform="translate(60 520) scale(.72)"/><use href="#tree" transform="translate(420 512) scale(.62)"/><use href="#tree" transform="translate(560 508) scale(.54)"/><use href="#tree" transform="translate(1330 508) scale(.54)"/><use href="#tree" transform="translate(1440 514) scale(.62)"/><use href="#tree" transform="translate(1552 520) scale(.72)"/></g>
     <!-- verge and road -->
     <path d="M0 508q500-14 1600 0v50H0z" fill="#5f8f3c"/>
     <path d="M0 532h1600v108H0z" fill="#3d4a4b"/><path d="M0 532h1600v7H0z" fill="#e9ecdf"/>
     <path d="M0 610h1600" stroke="#f3f1df" stroke-width="7" stroke-dasharray="90 70"/>
-    <!-- milestone -->
-    <g transform="translate(520 438)"><path d="M0 96V32a36 36 0 0 1 72 0v64z" fill="#fff"/><path d="M0 38v-6a36 36 0 0 1 72 0v6z" fill="#f08a1c"/><path d="M58 96V6a36 36 0 0 1 14 26v64z" fill="#123c37" opacity=".14"/><text x="35" y="62" text-anchor="middle" font-size="17">Dhakar</text><text x="35" y="86" text-anchor="middle" font-size="20">0 km</text></g>
     <!-- car -->
-    <g class="car"><g transform="translate(660 398)"><g id="seven">
+    <g class="car"><g transform="translate(700 398)"><g id="seven">
       <ellipse cx="258" cy="188" rx="268" ry="11" fill="#1d2728" opacity=".55"/>
       <path d="M96 6h176" stroke="#7b8a87" stroke-width="6" stroke-linecap="round"/>
       <path d="M8 132 12 92Q14 78 28 72L50 30Q58 12 82 12H268Q300 12 322 28L374 68 464 82Q498 88 502 112L506 136Q506 150 494 150H20Q8 148 8 132z" fill="url(#paint)"/>
@@ -103,6 +115,20 @@
       <use href="#wheel" x="102" y="150"/><use href="#wheel" x="412" y="150"/>
     </g></g></g>
   </svg>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <h2 data-t="servH">Cars for every kind of trip</h2>
+    <dl>
+      <div><dt data-t="s1">Airport pick-up and drop</dt><dd data-t="s1p">Amritsar, Delhi and Chandigarh airports, for arrivals and departures at any hour.</dd></div>
+      <div><dt data-t="s2">Outstation trips</dt><dd data-t="s2p">City to city, one way or return, for a day or as many days as you need.</dd></div>
+      <div><dt data-t="s3">Gurdwara visits and yatra</dt><dd data-t="s3p">Sri Harmandir Sahib, Sri Anandpur Sahib, Dera Baba Nanak, Katra and more.</dd></div>
+      <div><dt data-t="s4">Weddings and family functions</dt><dd data-t="s4p">Bring relatives from the station or airport, and take everyone home after.</dd></div>
+      <div><dt data-t="s5">Hill holidays</dt><dd data-t="s5p">Dharamshala, Dalhousie and Manali, with the same car for the whole trip.</dd></div>
+      <div><dt data-t="s6">Monthly hire</dt><dd data-t="s6p">A regular car for work, visits or a long stay in Punjab.</dd></div>
+    </dl>
+  </div>
 </section>
 
 <section class="cars" id="cars">
@@ -138,17 +164,18 @@
   </div>
 </section>
 
-<section class="places" id="places">
+<section class="places" id="routes">
   <div class="wrap two">
     <div>
-      <h2 data-t="placesH">Where do you need to go?</h2>
-      <p data-t="placesP">Pick a place to start your booking, or check the route from Dhakar first. If it isn’t listed, just type it in the form.</p>
-      <div class="kinds" id="kinds" role="group" aria-label="Filter places"></div>
+      <h2 data-t="placesH">Popular routes</h2>
+      <p data-t="placesP">Choose a route to start your booking. Every route also runs the other way, and we pick up from places that aren’t listed.</p>
+      <div class="kinds" id="kinds" role="group" aria-label="Filter routes"></div>
       <ul id="list"></ul>
     </div>
     <figure>
-      <svg id="map" role="img" aria-label="Places plotted around Dhakar"></svg>
-      <figcaption data-t="mapNote">Places are plotted by their real position. Lines show direction, not roads.</figcaption>
+      <svg id="map" role="img" aria-label="Popular routes drawn between towns"></svg>
+      <figcaption data-t="mapNote">Towns are at their real positions. Lines join pick-up and drop, they are not roads.</figcaption>
+      <p class="also" data-t="also">We also pick up and drop in Noida, Ghaziabad, Faridabad, Panipat, Karnal, Kurukshetra, Ambala and the towns in between.</p>
     </figure>
   </div>
 </section>
@@ -156,14 +183,14 @@
 <section class="book" id="book">
   <div class="wrap two">
     <form id="form" novalidate>
-      <h2 data-t="bookH">Send your trip details</h2>
+      <h2 data-t="bookH">Book your trip</h2>
       <fieldset><legend data-t="trip">Trip</legend><div class="seg" id="trips"></div></fieldset>
       <fieldset><legend data-t="car">Car</legend><div class="seg" id="carPick"></div></fieldset>
       <div class="grid">
-        <label><span data-t="from">Pick-up from</span><input id="from" list="towns" value="Dhakar" autocomplete="off"></label>
-        <label><span data-t="to">Going to</span><input id="to" list="towns" autocomplete="off" aria-describedby="err"><datalist id="towns"></datalist></label>
-        <button class="btn wide" id="swap" type="button" data-t="swap">Swap pick-up and destination</button>
-        <label><span data-t="date">Date</span><input id="date" type="date"></label>
+        <label><span data-t="from">Pick-up from</span><input id="from" data-f="from" list="towns" autocomplete="off" data-p="anyPlace" placeholder="Any town, airport or address"></label>
+        <label><span data-t="to">Drop at</span><input id="to" data-f="to" list="towns" autocomplete="off" data-p="anyPlace" placeholder="Any town, airport or address"><datalist id="towns"></datalist></label>
+        <button class="btn wide" id="swap" type="button" data-t="swap">Swap pick-up and drop</button>
+        <label><span data-t="date">Date</span><input id="date" data-f="date" type="date"></label>
         <label><span data-t="time">Pick-up time</span><input id="time" type="time"></label>
         <label><span data-t="people">Passengers</span><input id="people" type="number" min="1" max="60" inputmode="numeric" value="4"></label>
         <label><span data-t="name">Your name</span><input id="name" autocomplete="name"></label>
@@ -173,9 +200,10 @@
     <div class="msg">
       <h3 data-t="msgH">Your message</h3>
       <p id="bubble"></p>
-      <p id="err" role="alert"></p>
-      <button class="btn main" id="send" type="button"></button>
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn main" id="send" type="button" data-send></button>
       <button class="btn" id="copy" type="button" data-t="copy">Copy message</button>
+      <a class="more" id="way" target="_blank" rel="noopener" data-t="way" hidden>See this route on Google Maps</a>
       <p id="status" role="status"></p>
       <p class="small" data-t="noPay">This only sends a question. Nothing is booked or paid until you have agreed the car and price with us.</p>
     </div>
@@ -185,7 +213,8 @@
 <section class="find" id="find">
   <div class="wrap two">
     <div>
-      <h2 data-t="findH">Find us in Dhakar</h2>
+      <h2 data-t="findH">Contact us</h2>
+      <p class="off" data-t="office">Our office. You don’t need to come here, we come to you.</p>
       <address>Khalsa Travel Dhakar<br>Dhakar, Miani Malahan<br>Punjab 143517</address>
       <p id="hours" hidden></p>
       <div class="acts">
@@ -202,7 +231,7 @@
   </div>
 </section>
 </main>
-<footer><div class="wrap"><span>Khalsa Travel Dhakar</span><span data-t="foot">Dhakar, Gurdaspur district, Punjab</span></div></footer>
+<footer><div class="wrap"><span>Khalsa Travel Dhakar</span><span data-t="foot">Taxi and car hire across Punjab, Delhi and the hills</span></div></footer>
 <div class="dock"><a class="btn main" data-call="short" hidden></a><a class="btn wa" data-wa target="_blank" rel="noopener" hidden>WhatsApp</a></div>
 <script src="config.js"></script>
 <script src="app.js"></script>

@@ -16,7 +16,8 @@ If WhatsApp moves to another number, fill in `whatsapp`. If the phone number cha
 | Phone, WhatsApp, opening hours, links | `config.js` |
 | English text | `index.html` |
 | Punjabi text | the `pa` block in `app.js` |
-| List of places and map | `PLACES` in `app.js` |
+| Routes | `ROUTES` in `app.js` |
+| Towns suggested in the form and shown on the map | `PLACES` in `app.js` |
 
 ## Run and publish
 
