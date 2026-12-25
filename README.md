@@ -5,8 +5,9 @@ Plain HTML, CSS and JavaScript in English and Punjabi. There is no build step.
 
 ## Before going live
 
-Open `config.js` and fill in `phone` (country code first, digits only, for example `919812345678`).
-Until then the Call and WhatsApp buttons stay hidden and enquiries go to Instagram.
+The phone number and hours in `config.js` come from the Google Maps listing (December 2026). Check that they are right and that the
+number is on WhatsApp. If WhatsApp is on another number, fill in `whatsapp` as well. If the phone number changes, also change
+`telephone` near the top of `index.html`, which is what search engines read.
 
 ## Editing
 

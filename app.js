@@ -100,7 +100,7 @@ function render() {
   all('[data-t]').forEach(e => e.textContent = (lang === 'en' ? english : T())[e.dataset.t]);
   $('lang').textContent = T().other; $('lang').lang = lang === 'en' ? 'pa' : 'en';
   $('send').textContent = wa ? T().sendWa : T().sendIg;
-  if (B.phone) all('[data-call]').forEach(a => a.textContent = `${T().call} ${showPhone(B.phone)}`);
+  if (B.phone) all('[data-call]').forEach(a => a.textContent = a.dataset.call ? T().call : `${T().call} ${showPhone(B.phone)}`);
   const hours = lang === 'pa' && B.hoursPunjabi || B.hours;
   $('hours').textContent = hours; $('hours').hidden = !hours;
   $('trips').innerHTML = Object.entries(T().trips).map(([k, v]) => `<label><input type="radio" name="trip" value="${k}" ${k === trip ? 'checked' : ''}>${v}</label>`).join('');

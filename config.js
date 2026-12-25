@@ -3,14 +3,15 @@ window.BUSINESS = {
   // Mobile number with country code, digits only, e.g. "919812345678".
   // While this is empty the site hides the Call and WhatsApp buttons and
   // sends people to Instagram instead.
-  phone: "",
+  phone: "919417978047",
 
   // Only if WhatsApp is on a different number. Same format as above.
+  // While this is empty the WhatsApp button uses the phone number.
   whatsapp: "",
 
   // Shown in the contact section when filled in, e.g. "Every day, 6 am to 10 pm".
-  hours: "",
-  hoursPunjabi: "",
+  hours: "Open 24 hours",
+  hoursPunjabi: "24 ਘੰਟੇ ਖੁੱਲ੍ਹਾ",
 
   instagram: "khalsatraveldhakar",
   justdial: "https://www.justdial.com/Gurdaspur/Khalsa-Travels-Dhakkar/9999P1874-1874-250508131259-V2D2_BZDET",
